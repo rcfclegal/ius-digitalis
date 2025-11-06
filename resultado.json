@@ -1,0 +1,12 @@
+[
+  {
+    "text": "El contrato establece la cesión de derechos de autor sobre obras digitales.\n",
+    "predicted_label": "civil",
+    "confidence": 0.5916656255722046,
+    "timestamp": "2025-11-05T20:10:08.750018",
+    "method": "transformers",
+    "processing_time_ms": 1121.787,
+    "text_hash": "d04ac028e5b5ef42b756eb78e2a43a7f64e25a54fe209b6d86ba6c74d3345524",
+    "metadata": null
+  }
+]

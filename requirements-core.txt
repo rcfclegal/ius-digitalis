@@ -1,0 +1,143 @@
+# ============================================================================
+# REQUIREMENTS.TXT CONSOLIDADO - IUS-DIGITALIS
+# ============================================================================
+# Sistema de Clasificación Legal Automatizada y Anclaje Blockchain
+# Autor: Consultoría de Sistemas Legales Automatizados
+# Fecha: 2025-11-05
+# Versión: 1.0.0
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# CORE: Librerías fundamentales
+# ----------------------------------------------------------------------------
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+scikit-learn>=1.3.0,<2.0.0
+
+# ----------------------------------------------------------------------------
+# MACHINE LEARNING & NLP: Procesamiento de lenguaje natural
+# ----------------------------------------------------------------------------
+transformers>=4.35.0,<5.0.0
+sentence-transformers>=2.2.0,<3.0.0
+nltk>=3.8.0,<4.0.0
+
+# Modelo de lenguaje español para spaCy
+# Instalar con: python -m spacy download es_core_news_sm
+
+# ----------------------------------------------------------------------------
+# BLOCKCHAIN & CRIPTOGRAFÍA: Anclaje inmutable
+# ----------------------------------------------------------------------------
+web3>=6.0.0,<7.0.0
+eth-account>=0.10.0,<1.0.0
+cryptography>=41.0.0,<43.0.0
+
+# ----------------------------------------------------------------------------
+# BASE DE DATOS: Almacenamiento y persistencia
+# ----------------------------------------------------------------------------
+sqlalchemy>=2.0.0,<3.0.0
+alembic>=1.12.0,<2.0.0
+psycopg2-binary>=2.9.0,<3.0.0  # PostgreSQL
+pymongo>=4.5.0,<5.0.0  # MongoDB (opcional)
+
+# ----------------------------------------------------------------------------
+# API & WEB: Servicios REST
+# ----------------------------------------------------------------------------
+fastapi>=0.104.0,<1.0.0
+uvicorn[standard]>=0.24.0,<1.0.0
+pydantic>=2.4.0,<3.0.0
+httpx>=0.25.0,<1.0.0
+requests>=2.31.0,<3.0.0
+
+# ----------------------------------------------------------------------------
+# PROCESAMIENTO DE DATOS: ETL y limpieza
+# ----------------------------------------------------------------------------
+openpyxl>=3.1.0,<4.0.0  # Excel
+python-docx>=1.1.0,<2.0.0  # Word
+PyPDF2>=3.0.0,<4.0.0  # PDF
+textract>=1.6.0,<2.0.0  # Extracción multi-formato
+
+# ----------------------------------------------------------------------------
+# VISUALIZACIÓN: Dashboards y reportes
+# ----------------------------------------------------------------------------
+matplotlib>=3.8.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
+plotly>=5.17.0,<6.0.0
+streamlit>=1.28.0,<2.0.0  # Opcional: interfaz web
+
+# ----------------------------------------------------------------------------
+# UTILIDADES: Herramientas auxiliares
+# ----------------------------------------------------------------------------
+python-dotenv>=1.0.0,<2.0.0  # Variables de entorno
+click>=8.1.0,<9.0.0  # CLI interfaces
+tqdm>=4.66.0,<5.0.0  # Progress bars
+loguru>=0.7.0,<1.0.0  # Logging mejorado
+pyyaml>=6.0.0,<7.0.0  # Configuración YAML
+
+# ----------------------------------------------------------------------------
+# TESTING: Calidad y validación
+# ----------------------------------------------------------------------------
+pytest>=7.4.0,<8.0.0
+pytest-cov>=4.1.0,<5.0.0
+pytest-mock>=3.12.0,<4.0.0
+pytest-asyncio>=0.21.0,<1.0.0
+hypothesis>=6.92.0,<7.0.0  # Property-based testing
+
+# ----------------------------------------------------------------------------
+# DESARROLLO: Herramientas de desarrollo
+# ----------------------------------------------------------------------------
+black>=23.11.0,<25.0.0  # Code formatting
+flake8>=6.1.0,<7.0.0  # Linting
+pylint>=3.0.0,<4.0.0  # Static analysis
+mypy>=1.7.0,<2.0.0  # Type checking
+isort>=5.12.0,<6.0.0  # Import sorting
+pre-commit>=3.5.0,<4.0.0  # Git hooks
+
+# ----------------------------------------------------------------------------
+# JUPYTER: Notebooks y experimentación
+# ----------------------------------------------------------------------------
+ipykernel>=6.26.0,<7.0.0
+ipywidgets>=8.1.0,<9.0.0
+
+# ----------------------------------------------------------------------------
+# SEGURIDAD: Auditoría y compliance
+# ----------------------------------------------------------------------------
+safety>=2.3.0,<4.0.0  # Vulnerability scanning
+bandit>=1.7.0,<2.0.0  # Security linting
+
+# ----------------------------------------------------------------------------
+# MONITOREO: Observabilidad y métricas
+# ----------------------------------------------------------------------------
+prometheus-client>=0.19.0,<1.0.0
+sentry-sdk>=1.38.0,<2.0.0  # Error tracking
+
+# ----------------------------------------------------------------------------
+# CLOUD & DEPLOYMENT: Infraestructura
+# ----------------------------------------------------------------------------
+boto3>=1.29.0,<2.0.0  # AWS SDK
+google-cloud-storage>=2.10.0,<3.0.0  # GCP
+azure-storage-blob>=12.19.0,<13.0.0  # Azure
+docker>=6.1.0,<7.0.0  # Docker SDK
+
+# ----------------------------------------------------------------------------
+# NOTAS DE INSTALACIÓN
+# ----------------------------------------------------------------------------
+# 
+# Instalación básica:
+#   pip install -r requirements.txt
+#
+# Instalación con CUDA (GPU):
+#   pip install torch==2.0.0+cu118 -f https://download.pytorch.org/whl/torch_stable.html
+#
+# Modelo spaCy español:
+#   python -m spacy download es_core_news_sm
+#
+# Modelo transformers (ejemplo):
+#   python -c "from transformers import AutoModel; AutoModel.from_pretrained('dccuchile/bert-base-spanish-wwm-cased')"
+#
+# ============================================================================
+# VERSIONES PROBADAS Y VALIDADAS
+# ============================================================================
+# Python: 3.9, 3.10, 3.11
+# Sistema Operativo: Ubuntu 20.04+, macOS 12+, Windows 10+
+# Arquitectura: x86_64, ARM64 (Apple Silicon compatible)
+# ============================================================================
